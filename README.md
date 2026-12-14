@@ -60,5 +60,26 @@ Get a little better every day.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/SAI-2509/leetcode_problems/tree/main/0002-add-two-numbers/) | Medium |
+| [0292-nim-game](https://github.com/SAI-2509/leetcode_problems/tree/main/0292-nim-game/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0445-add-two-numbers-ii/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/SAI-2509/leetcode_problems/tree/main/0292-nim-game/) | Easy |
+## Minimax
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/SAI-2509/leetcode_problems/tree/main/0292-nim-game/) | Easy |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/SAI-2509/leetcode_problems/tree/main/0292-nim-game/) | Easy |
+## Nim Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/SAI-2509/leetcode_problems/tree/main/0292-nim-game/) | Easy |
+## Impartial Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/SAI-2509/leetcode_problems/tree/main/0292-nim-game/) | Easy |
 <!---LeetCode Topics End-->
