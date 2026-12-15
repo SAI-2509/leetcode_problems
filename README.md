@@ -73,6 +73,7 @@ Get a little better every day.
 | [2180-count-integers-with-even-digit-sum](https://github.com/SAI-2509/leetcode_problems/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/SAI-2509/leetcode_problems/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/SAI-2509/leetcode_problems/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
+| [2843-count-symmetric-integers](https://github.com/SAI-2509/leetcode_problems/tree/main/2843-count-symmetric-integers/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -101,4 +102,8 @@ Get a little better every day.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1323-maximum-69-number](https://github.com/SAI-2509/leetcode_problems/tree/main/1323-maximum-69-number/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2843-count-symmetric-integers](https://github.com/SAI-2509/leetcode_problems/tree/main/2843-count-symmetric-integers/) | Easy |
 <!---LeetCode Topics End-->
