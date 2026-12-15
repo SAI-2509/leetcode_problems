@@ -65,6 +65,7 @@ Get a little better every day.
 | [0002-add-two-numbers](https://github.com/SAI-2509/leetcode_problems/tree/main/0002-add-two-numbers/) | Medium |
 | [0292-nim-game](https://github.com/SAI-2509/leetcode_problems/tree/main/0292-nim-game/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0445-add-two-numbers-ii/) | Medium |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/SAI-2509/leetcode_problems/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1323-maximum-69-number](https://github.com/SAI-2509/leetcode_problems/tree/main/1323-maximum-69-number/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/SAI-2509/leetcode_problems/tree/main/2413-smallest-even-multiple/) | Easy |
 ## Brainteaser
