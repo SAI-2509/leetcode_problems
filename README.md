@@ -79,6 +79,7 @@ Get a little better every day.
 | [2520-count-the-digits-that-divide-a-number](https://github.com/SAI-2509/leetcode_problems/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2544-alternating-digit-sum](https://github.com/SAI-2509/leetcode_problems/tree/main/2544-alternating-digit-sum/) | Easy |
+| [2652-sum-multiples](https://github.com/SAI-2509/leetcode_problems/tree/main/2652-sum-multiples/) | Easy |
 | [2843-count-symmetric-integers](https://github.com/SAI-2509/leetcode_problems/tree/main/2843-count-symmetric-integers/) | Easy |
 | [3099-harshad-number](https://github.com/SAI-2509/leetcode_problems/tree/main/3099-harshad-number/) | Easy |
 ## Brainteaser
