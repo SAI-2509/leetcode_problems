@@ -73,6 +73,7 @@ Get a little better every day.
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/SAI-2509/leetcode_problems/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1323-maximum-69-number](https://github.com/SAI-2509/leetcode_problems/tree/main/1323-maximum-69-number/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/SAI-2509/leetcode_problems/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
+| [1952-three-divisors](https://github.com/SAI-2509/leetcode_problems/tree/main/1952-three-divisors/) | Easy |
 | [2119-a-number-after-a-double-reversal](https://github.com/SAI-2509/leetcode_problems/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 | [2180-count-integers-with-even-digit-sum](https://github.com/SAI-2509/leetcode_problems/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/SAI-2509/leetcode_problems/tree/main/2413-smallest-even-multiple/) | Easy |
@@ -106,6 +107,7 @@ Get a little better every day.
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1952-three-divisors](https://github.com/SAI-2509/leetcode_problems/tree/main/1952-three-divisors/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/SAI-2509/leetcode_problems/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2427-number-of-common-factors](https://github.com/SAI-2509/leetcode_problems/tree/main/2427-number-of-common-factors/) | Easy |
 ## Greedy
@@ -115,6 +117,7 @@ Get a little better every day.
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1952-three-divisors](https://github.com/SAI-2509/leetcode_problems/tree/main/1952-three-divisors/) | Easy |
 | [2427-number-of-common-factors](https://github.com/SAI-2509/leetcode_problems/tree/main/2427-number-of-common-factors/) | Easy |
 | [2843-count-symmetric-integers](https://github.com/SAI-2509/leetcode_problems/tree/main/2843-count-symmetric-integers/) | Easy |
 ## Bit Manipulation
@@ -133,4 +136,12 @@ Get a little better every day.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2427-number-of-common-factors](https://github.com/SAI-2509/leetcode_problems/tree/main/2427-number-of-common-factors/) | Easy |
+## Prime Factorization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1952-three-divisors](https://github.com/SAI-2509/leetcode_problems/tree/main/1952-three-divisors/) | Easy |
+## Sieve Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1952-three-divisors](https://github.com/SAI-2509/leetcode_problems/tree/main/1952-three-divisors/) | Easy |
 <!---LeetCode Topics End-->
