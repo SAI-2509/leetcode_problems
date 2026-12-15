@@ -32,6 +32,7 @@ Get a little better every day.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0073-set-matrix-zeroes](https://github.com/SAI-2509/leetcode_problems/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0771-jewels-and-stones](https://github.com/SAI-2509/leetcode_problems/tree/main/0771-jewels-and-stones/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SAI-2509/leetcode_problems/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -133,6 +134,7 @@ Get a little better every day.
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0771-jewels-and-stones](https://github.com/SAI-2509/leetcode_problems/tree/main/0771-jewels-and-stones/) | Easy |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/SAI-2509/leetcode_problems/tree/main/1945-sum-of-digits-of-string-after-convert/) | Easy |
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
