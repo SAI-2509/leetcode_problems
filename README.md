@@ -31,6 +31,7 @@ Get a little better every day.
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SAI-2509/leetcode_problems/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/SAI-2509/leetcode_problems/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1822-sign-of-the-product-of-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -86,6 +87,7 @@ Get a little better every day.
 | [1323-maximum-69-number](https://github.com/SAI-2509/leetcode_problems/tree/main/1323-maximum-69-number/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/SAI-2509/leetcode_problems/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1492-the-kth-factor-of-n](https://github.com/SAI-2509/leetcode_problems/tree/main/1492-the-kth-factor-of-n/) | Medium |
+| [1822-sign-of-the-product-of-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [1952-three-divisors](https://github.com/SAI-2509/leetcode_problems/tree/main/1952-three-divisors/) | Easy |
 | [2119-a-number-after-a-double-reversal](https://github.com/SAI-2509/leetcode_problems/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 | [2180-count-integers-with-even-digit-sum](https://github.com/SAI-2509/leetcode_problems/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
