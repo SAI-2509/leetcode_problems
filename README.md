@@ -26,6 +26,7 @@ Get a little better every day.
 | [0414-third-maximum-number](https://github.com/SAI-2509/leetcode_problems/tree/main/0414-third-maximum-number/) | Easy |
 | [0682-baseball-game](https://github.com/SAI-2509/leetcode_problems/tree/main/0682-baseball-game/) | Easy |
 | [0724-find-pivot-index](https://github.com/SAI-2509/leetcode_problems/tree/main/0724-find-pivot-index/) | Easy |
+| [0989-add-to-array-form-of-integer](https://github.com/SAI-2509/leetcode_problems/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/SAI-2509/leetcode_problems/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/SAI-2509/leetcode_problems/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/SAI-2509/leetcode_problems/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
@@ -87,6 +88,7 @@ Get a little better every day.
 | [0066-plus-one](https://github.com/SAI-2509/leetcode_problems/tree/main/0066-plus-one/) | Easy |
 | [0292-nim-game](https://github.com/SAI-2509/leetcode_problems/tree/main/0292-nim-game/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0445-add-two-numbers-ii/) | Medium |
+| [0989-add-to-array-form-of-integer](https://github.com/SAI-2509/leetcode_problems/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/SAI-2509/leetcode_problems/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/SAI-2509/leetcode_problems/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1323-maximum-69-number](https://github.com/SAI-2509/leetcode_problems/tree/main/1323-maximum-69-number/) | Easy |
