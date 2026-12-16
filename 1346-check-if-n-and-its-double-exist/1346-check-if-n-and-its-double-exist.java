@@ -1,0 +1,15 @@
+class Solution {
+    public boolean checkIfExist(int[] arr) {
+        int n=arr.length;
+        for(int i=0;i<n;i++){
+            int num=arr[i];
+            for(int j=i+1;j<n;j++){
+                if(arr[i]==arr[j]*2 || arr[i]*2==arr[j]){
+                    return true;
+                }
+            }
+        }
+        return false;
+        
+    }
+}
