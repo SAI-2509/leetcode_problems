@@ -20,6 +20,7 @@ Get a little better every day.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/SAI-2509/leetcode_problems/tree/main/0054-spiral-matrix/) | Medium |
+| [0066-plus-one](https://github.com/SAI-2509/leetcode_problems/tree/main/0066-plus-one/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/SAI-2509/leetcode_problems/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0283-move-zeroes](https://github.com/SAI-2509/leetcode_problems/tree/main/0283-move-zeroes/) | Easy |
 | [0414-third-maximum-number](https://github.com/SAI-2509/leetcode_problems/tree/main/0414-third-maximum-number/) | Easy |
@@ -77,6 +78,7 @@ Get a little better every day.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/SAI-2509/leetcode_problems/tree/main/0002-add-two-numbers/) | Medium |
+| [0066-plus-one](https://github.com/SAI-2509/leetcode_problems/tree/main/0066-plus-one/) | Easy |
 | [0292-nim-game](https://github.com/SAI-2509/leetcode_problems/tree/main/0292-nim-game/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/SAI-2509/leetcode_problems/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
