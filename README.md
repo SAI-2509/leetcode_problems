@@ -28,6 +28,7 @@ Get a little better every day.
 | [0724-find-pivot-index](https://github.com/SAI-2509/leetcode_problems/tree/main/0724-find-pivot-index/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/SAI-2509/leetcode_problems/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/SAI-2509/leetcode_problems/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
+| [1346-check-if-n-and-its-double-exist](https://github.com/SAI-2509/leetcode_problems/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SAI-2509/leetcode_problems/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/SAI-2509/leetcode_problems/tree/main/1480-running-sum-of-1d-array/) | Easy |
@@ -38,6 +39,7 @@ Get a little better every day.
 | ------- | ------- |
 | [0073-set-matrix-zeroes](https://github.com/SAI-2509/leetcode_problems/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0771-jewels-and-stones](https://github.com/SAI-2509/leetcode_problems/tree/main/0771-jewels-and-stones/) | Easy |
+| [1346-check-if-n-and-its-double-exist](https://github.com/SAI-2509/leetcode_problems/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SAI-2509/leetcode_problems/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -69,6 +71,7 @@ Get a little better every day.
 | ------- | ------- |
 | [0234-palindrome-linked-list](https://github.com/SAI-2509/leetcode_problems/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/SAI-2509/leetcode_problems/tree/main/0283-move-zeroes/) | Easy |
+| [1346-check-if-n-and-its-double-exist](https://github.com/SAI-2509/leetcode_problems/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -171,6 +174,7 @@ Get a little better every day.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0414-third-maximum-number](https://github.com/SAI-2509/leetcode_problems/tree/main/0414-third-maximum-number/) | Easy |
+| [1346-check-if-n-and-its-double-exist](https://github.com/SAI-2509/leetcode_problems/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SAI-2509/leetcode_problems/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 ## Counting Sort
@@ -181,4 +185,8 @@ Get a little better every day.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1346-check-if-n-and-its-double-exist](https://github.com/SAI-2509/leetcode_problems/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 <!---LeetCode Topics End-->
