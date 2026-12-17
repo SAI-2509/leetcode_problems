@@ -35,6 +35,7 @@ Get a little better every day.
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/SAI-2509/leetcode_problems/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/SAI-2509/leetcode_problems/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1572-matrix-diagonal-sum](https://github.com/SAI-2509/leetcode_problems/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 ## Hash Table
@@ -50,6 +51,7 @@ Get a little better every day.
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/SAI-2509/leetcode_problems/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/SAI-2509/leetcode_problems/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [1572-matrix-diagonal-sum](https://github.com/SAI-2509/leetcode_problems/tree/main/1572-matrix-diagonal-sum/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
