@@ -68,6 +68,7 @@ Get a little better every day.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/SAI-2509/leetcode_problems/tree/main/0002-add-two-numbers/) | Medium |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/SAI-2509/leetcode_problems/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0206-reverse-linked-list](https://github.com/SAI-2509/leetcode_problems/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/SAI-2509/leetcode_problems/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0445-add-two-numbers-ii/) | Medium |
