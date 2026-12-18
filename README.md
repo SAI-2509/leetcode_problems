@@ -116,6 +116,7 @@ Get a little better every day.
 | [2180-count-integers-with-even-digit-sum](https://github.com/SAI-2509/leetcode_problems/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/SAI-2509/leetcode_problems/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2427-number-of-common-factors](https://github.com/SAI-2509/leetcode_problems/tree/main/2427-number-of-common-factors/) | Easy |
+| [2469-convert-the-temperature](https://github.com/SAI-2509/leetcode_problems/tree/main/2469-convert-the-temperature/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/SAI-2509/leetcode_problems/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2544-alternating-digit-sum](https://github.com/SAI-2509/leetcode_problems/tree/main/2544-alternating-digit-sum/) | Easy |
