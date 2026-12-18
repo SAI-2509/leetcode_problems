@@ -21,6 +21,7 @@ Get a little better every day.
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/SAI-2509/leetcode_problems/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/SAI-2509/leetcode_problems/tree/main/0054-spiral-matrix/) | Medium |
+| [0059-spiral-matrix-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0066-plus-one](https://github.com/SAI-2509/leetcode_problems/tree/main/0066-plus-one/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/SAI-2509/leetcode_problems/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0189-rotate-array](https://github.com/SAI-2509/leetcode_problems/tree/main/0189-rotate-array/) | Medium |
@@ -53,6 +54,7 @@ Get a little better every day.
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/SAI-2509/leetcode_problems/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/SAI-2509/leetcode_problems/tree/main/0054-spiral-matrix/) | Medium |
+| [0059-spiral-matrix-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/SAI-2509/leetcode_problems/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0867-transpose-matrix](https://github.com/SAI-2509/leetcode_problems/tree/main/0867-transpose-matrix/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/SAI-2509/leetcode_problems/tree/main/1572-matrix-diagonal-sum/) | Easy |
@@ -60,6 +62,7 @@ Get a little better every day.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/SAI-2509/leetcode_problems/tree/main/0054-spiral-matrix/) | Medium |
+| [0059-spiral-matrix-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0682-baseball-game](https://github.com/SAI-2509/leetcode_problems/tree/main/0682-baseball-game/) | Easy |
 | [0867-transpose-matrix](https://github.com/SAI-2509/leetcode_problems/tree/main/0867-transpose-matrix/) | Easy |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/SAI-2509/leetcode_problems/tree/main/1945-sum-of-digits-of-string-after-convert/) | Easy |
