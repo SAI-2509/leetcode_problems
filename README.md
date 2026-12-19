@@ -29,6 +29,7 @@ Get a little better every day.
 | [0414-third-maximum-number](https://github.com/SAI-2509/leetcode_problems/tree/main/0414-third-maximum-number/) | Easy |
 | [0682-baseball-game](https://github.com/SAI-2509/leetcode_problems/tree/main/0682-baseball-game/) | Easy |
 | [0724-find-pivot-index](https://github.com/SAI-2509/leetcode_problems/tree/main/0724-find-pivot-index/) | Easy |
+| [0832-flipping-an-image](https://github.com/SAI-2509/leetcode_problems/tree/main/0832-flipping-an-image/) | Easy |
 | [0867-transpose-matrix](https://github.com/SAI-2509/leetcode_problems/tree/main/0867-transpose-matrix/) | Easy |
 | [0989-add-to-array-form-of-integer](https://github.com/SAI-2509/leetcode_problems/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/SAI-2509/leetcode_problems/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
@@ -56,6 +57,7 @@ Get a little better every day.
 | [0054-spiral-matrix](https://github.com/SAI-2509/leetcode_problems/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/SAI-2509/leetcode_problems/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0832-flipping-an-image](https://github.com/SAI-2509/leetcode_problems/tree/main/0832-flipping-an-image/) | Easy |
 | [0867-transpose-matrix](https://github.com/SAI-2509/leetcode_problems/tree/main/0867-transpose-matrix/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/SAI-2509/leetcode_problems/tree/main/1572-matrix-diagonal-sum/) | Easy |
 ## Simulation
@@ -64,6 +66,7 @@ Get a little better every day.
 | [0054-spiral-matrix](https://github.com/SAI-2509/leetcode_problems/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0682-baseball-game](https://github.com/SAI-2509/leetcode_problems/tree/main/0682-baseball-game/) | Easy |
+| [0832-flipping-an-image](https://github.com/SAI-2509/leetcode_problems/tree/main/0832-flipping-an-image/) | Easy |
 | [0867-transpose-matrix](https://github.com/SAI-2509/leetcode_problems/tree/main/0867-transpose-matrix/) | Easy |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/SAI-2509/leetcode_problems/tree/main/1945-sum-of-digits-of-string-after-convert/) | Easy |
 | [2180-count-integers-with-even-digit-sum](https://github.com/SAI-2509/leetcode_problems/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
@@ -87,6 +90,7 @@ Get a little better every day.
 | [0189-rotate-array](https://github.com/SAI-2509/leetcode_problems/tree/main/0189-rotate-array/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/SAI-2509/leetcode_problems/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/SAI-2509/leetcode_problems/tree/main/0283-move-zeroes/) | Easy |
+| [0832-flipping-an-image](https://github.com/SAI-2509/leetcode_problems/tree/main/0832-flipping-an-image/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/SAI-2509/leetcode_problems/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -163,6 +167,7 @@ Get a little better every day.
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0832-flipping-an-image](https://github.com/SAI-2509/leetcode_problems/tree/main/0832-flipping-an-image/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/SAI-2509/leetcode_problems/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 ## String
 | Problem Name | Difficulty |
