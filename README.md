@@ -81,6 +81,7 @@ Get a little better every day.
 | [0024-swap-nodes-in-pairs](https://github.com/SAI-2509/leetcode_problems/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0061-rotate-list](https://github.com/SAI-2509/leetcode_problems/tree/main/0061-rotate-list/) | Medium |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/SAI-2509/leetcode_problems/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
+| [0092-reverse-linked-list-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0092-reverse-linked-list-ii/) | Medium |
 | [0141-linked-list-cycle](https://github.com/SAI-2509/leetcode_problems/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/SAI-2509/leetcode_problems/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/SAI-2509/leetcode_problems/tree/main/0206-reverse-linked-list/) | Easy |
