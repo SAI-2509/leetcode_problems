@@ -87,6 +87,7 @@ Get a little better every day.
 | [0206-reverse-linked-list](https://github.com/SAI-2509/leetcode_problems/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/SAI-2509/leetcode_problems/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0445-add-two-numbers-ii/) | Medium |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/SAI-2509/leetcode_problems/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -107,6 +108,7 @@ Get a little better every day.
 | [0283-move-zeroes](https://github.com/SAI-2509/leetcode_problems/tree/main/0283-move-zeroes/) | Easy |
 | [0832-flipping-an-image](https://github.com/SAI-2509/leetcode_problems/tree/main/0832-flipping-an-image/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/SAI-2509/leetcode_problems/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/SAI-2509/leetcode_problems/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
