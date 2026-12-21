@@ -10,27 +10,39 @@
  */
 class Solution {
     public ListNode mergeTwoLists(ListNode list1, ListNode list2) {
-        ListNode i=list1;
-        ListNode j=list2;
-        ArrayList<Integer>arr=new ArrayList<>();
+
+        if(list1==null){
+            return list2;
+        }
+        if(list2==null){
+            return list1;
+        }
+        ListNode head=null;
+        ListNode tail=null;
+      ListNode temp=null;
+        while(list1!=null && list2!=null){
+            if(list1.val<=list2.val){
+                temp=new ListNode(list1.val);
+                list1=list1.next;
+            }else{
+               temp=new ListNode(list2.val);
+                list2=list2.next;
+            }
+            if(head==null){
+                head=temp;
+                tail=temp;
+            }else{
+                tail.next=temp;
+                tail=temp;
+            }
+        }
+       if(list1==null){
+            tail.next=list2;
+        }
+        if(list2==null){
+            tail.next=list1;
+        }
+        return head;
         
-        while(i!=null){
-            arr.add(i.val);
-            i=i.next;
-        }
-        while(j!=null){
-            arr.add(j.val);
-            j=j.next;
-        }
-        Collections.sort(arr);
-        ListNode dummy=new ListNode(-1);
-        ListNode temp=dummy;
-        int n=arr.size();
-        for(int k=0;k<=n-1;k++){
-            ListNode temp1=new ListNode(arr.get(k));
-            temp.next=temp1;
-            temp=temp1;
-        }
-     return dummy.next;   
     }
 }
