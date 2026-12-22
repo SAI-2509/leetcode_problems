@@ -73,6 +73,7 @@ Get a little better every day.
 | [1688-count-of-matches-in-tournament](https://github.com/SAI-2509/leetcode_problems/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/SAI-2509/leetcode_problems/tree/main/1945-sum-of-digits-of-string-after-convert/) | Easy |
 | [2180-count-integers-with-even-digit-sum](https://github.com/SAI-2509/leetcode_problems/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
+| [2582-pass-the-pillow](https://github.com/SAI-2509/leetcode_problems/tree/main/2582-pass-the-pillow/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -145,6 +146,7 @@ Get a little better every day.
 | [2520-count-the-digits-that-divide-a-number](https://github.com/SAI-2509/leetcode_problems/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2544-alternating-digit-sum](https://github.com/SAI-2509/leetcode_problems/tree/main/2544-alternating-digit-sum/) | Easy |
+| [2582-pass-the-pillow](https://github.com/SAI-2509/leetcode_problems/tree/main/2582-pass-the-pillow/) | Easy |
 | [2652-sum-multiples](https://github.com/SAI-2509/leetcode_problems/tree/main/2652-sum-multiples/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/SAI-2509/leetcode_problems/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
 | [2843-count-symmetric-integers](https://github.com/SAI-2509/leetcode_problems/tree/main/2843-count-symmetric-integers/) | Easy |
