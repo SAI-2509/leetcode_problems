@@ -10,54 +10,55 @@
  */
 class Solution {
     public ListNode sortList(ListNode head) {
-        if (head == null || head.next == null) {
+        if(head==null || head.next==null){
             return head;
         }
-        ListNode fast = head.next;
-        ListNode slow = head;
-        while (fast != null && fast.next != null) {
-            slow = slow.next;
-            fast = fast.next.next;
+        ListNode slow=head;
+        ListNode fast=head.next;
+        while(fast!=null && fast.next!=null){
+            slow=slow.next;
+            fast=fast.next.next;
         }
-        ListNode second = slow.next;
-        slow.next = null;
+        ListNode second=slow.next;
+        slow.next=null;
         ListNode left=sortList(head);
         ListNode right=sortList(second);
         return merge(left,right);
+        
 
+        
     }
-
-    public ListNode merge(ListNode list1, ListNode list2) {
-        if (list1 == null) {
-            return list2;
+    ListNode merge(ListNode left,ListNode right){
+        if(left==null){
+            return right;
         }
-        if (list2 == null) {
-            return list1;
+        if(right==null){
+            return left;
         }
-        ListNode head = null;
-        ListNode tail = null;
-        ListNode temp = null;
-        while (list1 != null && list2 != null) {
-            if (list1.val <= list2.val) {
-                temp = new ListNode(list1.val);
-                list1 = list1.next;
-            } else {
-                temp = new ListNode(list2.val);
-                list2 = list2.next;
+        ListNode head=null;
+        ListNode tail=null;
+        ListNode temp=null;
+        while(left!=null && right!=null){
+            if(left.val<=right.val){
+                temp=new ListNode(left.val);
+                left=left.next;
+            }else{
+                temp=new ListNode(right.val);
+                right=right.next;
             }
-            if (head == null) {
-                head = temp;
-                tail = temp;
-            } else {
-                tail.next = temp;
-                tail = temp;
+            if(head==null){
+                head=temp;
+                tail=temp;
+            }else{
+                tail.next=temp;
+                tail=temp;
             }
+        } 
+        if(left!=null){
+            tail.next=left;
         }
-        if (list1 == null) {
-            tail.next = list2;
-        }
-        if (list2 == null) {
-            tail.next = list1;
+        if(right!=null){
+            tail.next=right;
         }
         return head;
     }
