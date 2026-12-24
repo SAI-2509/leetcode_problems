@@ -130,6 +130,7 @@ Get a little better every day.
 | [0066-plus-one](https://github.com/SAI-2509/leetcode_problems/tree/main/0066-plus-one/) | Easy |
 | [0189-rotate-array](https://github.com/SAI-2509/leetcode_problems/tree/main/0189-rotate-array/) | Medium |
 | [0292-nim-game](https://github.com/SAI-2509/leetcode_problems/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/SAI-2509/leetcode_problems/tree/main/0319-bulb-switcher/) | Medium |
 | [0445-add-two-numbers-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0989-add-to-array-form-of-integer](https://github.com/SAI-2509/leetcode_problems/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/SAI-2509/leetcode_problems/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
@@ -158,6 +159,7 @@ Get a little better every day.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/SAI-2509/leetcode_problems/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/SAI-2509/leetcode_problems/tree/main/0319-bulb-switcher/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
