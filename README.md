@@ -131,6 +131,7 @@ Get a little better every day.
 | [0189-rotate-array](https://github.com/SAI-2509/leetcode_problems/tree/main/0189-rotate-array/) | Medium |
 | [0292-nim-game](https://github.com/SAI-2509/leetcode_problems/tree/main/0292-nim-game/) | Easy |
 | [0319-bulb-switcher](https://github.com/SAI-2509/leetcode_problems/tree/main/0319-bulb-switcher/) | Medium |
+| [0367-valid-perfect-square](https://github.com/SAI-2509/leetcode_problems/tree/main/0367-valid-perfect-square/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0989-add-to-array-form-of-integer](https://github.com/SAI-2509/leetcode_problems/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/SAI-2509/leetcode_problems/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
@@ -248,6 +249,7 @@ Get a little better every day.
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0367-valid-perfect-square](https://github.com/SAI-2509/leetcode_problems/tree/main/0367-valid-perfect-square/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/SAI-2509/leetcode_problems/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
