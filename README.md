@@ -88,6 +88,7 @@ Get a little better every day.
 | [0021-merge-two-sorted-lists](https://github.com/SAI-2509/leetcode_problems/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0024-swap-nodes-in-pairs](https://github.com/SAI-2509/leetcode_problems/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0061-rotate-list](https://github.com/SAI-2509/leetcode_problems/tree/main/0061-rotate-list/) | Medium |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/SAI-2509/leetcode_problems/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0092-reverse-linked-list-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0092-reverse-linked-list-ii/) | Medium |
 | [0141-linked-list-cycle](https://github.com/SAI-2509/leetcode_problems/tree/main/0141-linked-list-cycle/) | Easy |
@@ -112,6 +113,7 @@ Get a little better every day.
 | ------- | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/SAI-2509/leetcode_problems/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0061-rotate-list](https://github.com/SAI-2509/leetcode_problems/tree/main/0061-rotate-list/) | Medium |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0141-linked-list-cycle](https://github.com/SAI-2509/leetcode_problems/tree/main/0141-linked-list-cycle/) | Easy |
 | [0148-sort-list](https://github.com/SAI-2509/leetcode_problems/tree/main/0148-sort-list/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/SAI-2509/leetcode_problems/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
