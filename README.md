@@ -27,6 +27,7 @@ Get a little better every day.
 | [0189-rotate-array](https://github.com/SAI-2509/leetcode_problems/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/SAI-2509/leetcode_problems/tree/main/0283-move-zeroes/) | Easy |
 | [0414-third-maximum-number](https://github.com/SAI-2509/leetcode_problems/tree/main/0414-third-maximum-number/) | Easy |
+| [0605-can-place-flowers](https://github.com/SAI-2509/leetcode_problems/tree/main/0605-can-place-flowers/) | Easy |
 | [0682-baseball-game](https://github.com/SAI-2509/leetcode_problems/tree/main/0682-baseball-game/) | Easy |
 | [0724-find-pivot-index](https://github.com/SAI-2509/leetcode_problems/tree/main/0724-find-pivot-index/) | Easy |
 | [0832-flipping-an-image](https://github.com/SAI-2509/leetcode_problems/tree/main/0832-flipping-an-image/) | Easy |
@@ -197,6 +198,7 @@ Get a little better every day.
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0605-can-place-flowers](https://github.com/SAI-2509/leetcode_problems/tree/main/0605-can-place-flowers/) | Easy |
 | [1323-maximum-69-number](https://github.com/SAI-2509/leetcode_problems/tree/main/1323-maximum-69-number/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
