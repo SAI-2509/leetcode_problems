@@ -82,6 +82,7 @@ Get a little better every day.
 | [2582-pass-the-pillow](https://github.com/SAI-2509/leetcode_problems/tree/main/2582-pass-the-pillow/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/SAI-2509/leetcode_problems/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/SAI-2509/leetcode_problems/tree/main/3894-traffic-signal-color/) | Easy |
+| [3959-check-good-integer](https://github.com/SAI-2509/leetcode_problems/tree/main/3959-check-good-integer/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -167,6 +168,7 @@ Get a little better every day.
 | [2843-count-symmetric-integers](https://github.com/SAI-2509/leetcode_problems/tree/main/2843-count-symmetric-integers/) | Easy |
 | [3099-harshad-number](https://github.com/SAI-2509/leetcode_problems/tree/main/3099-harshad-number/) | Easy |
 | [3894-traffic-signal-color](https://github.com/SAI-2509/leetcode_problems/tree/main/3894-traffic-signal-color/) | Easy |
+| [3959-check-good-integer](https://github.com/SAI-2509/leetcode_problems/tree/main/3959-check-good-integer/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
