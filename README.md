@@ -153,6 +153,7 @@ Get a little better every day.
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/SAI-2509/leetcode_problems/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1492-the-kth-factor-of-n](https://github.com/SAI-2509/leetcode_problems/tree/main/1492-the-kth-factor-of-n/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/SAI-2509/leetcode_problems/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1523-count-odd-numbers-in-an-interval-range](https://github.com/SAI-2509/leetcode_problems/tree/main/1523-count-odd-numbers-in-an-interval-range/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/SAI-2509/leetcode_problems/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [1952-three-divisors](https://github.com/SAI-2509/leetcode_problems/tree/main/1952-three-divisors/) | Easy |
