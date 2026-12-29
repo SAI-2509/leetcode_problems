@@ -144,6 +144,7 @@ Get a little better every day.
 | [0367-valid-perfect-square](https://github.com/SAI-2509/leetcode_problems/tree/main/0367-valid-perfect-square/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [0728-self-dividing-numbers](https://github.com/SAI-2509/leetcode_problems/tree/main/0728-self-dividing-numbers/) | Easy |
 | [0989-add-to-array-form-of-integer](https://github.com/SAI-2509/leetcode_problems/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/SAI-2509/leetcode_problems/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/SAI-2509/leetcode_problems/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
