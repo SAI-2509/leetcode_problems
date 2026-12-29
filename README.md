@@ -41,6 +41,7 @@ Get a little better every day.
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/SAI-2509/leetcode_problems/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/SAI-2509/leetcode_problems/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1534-count-good-triplets](https://github.com/SAI-2509/leetcode_problems/tree/main/1534-count-good-triplets/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/SAI-2509/leetcode_problems/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/SAI-2509/leetcode_problems/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
@@ -208,6 +209,7 @@ Get a little better every day.
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1534-count-good-triplets](https://github.com/SAI-2509/leetcode_problems/tree/main/1534-count-good-triplets/) | Easy |
 | [1952-three-divisors](https://github.com/SAI-2509/leetcode_problems/tree/main/1952-three-divisors/) | Easy |
 | [2427-number-of-common-factors](https://github.com/SAI-2509/leetcode_problems/tree/main/2427-number-of-common-factors/) | Easy |
 | [2843-count-symmetric-integers](https://github.com/SAI-2509/leetcode_problems/tree/main/2843-count-symmetric-integers/) | Easy |
