@@ -173,6 +173,7 @@ Get a little better every day.
 | [2769-find-the-maximum-achievable-number](https://github.com/SAI-2509/leetcode_problems/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
 | [2843-count-symmetric-integers](https://github.com/SAI-2509/leetcode_problems/tree/main/2843-count-symmetric-integers/) | Easy |
 | [3099-harshad-number](https://github.com/SAI-2509/leetcode_problems/tree/main/3099-harshad-number/) | Easy |
+| [3345-smallest-divisible-digit-product-i](https://github.com/SAI-2509/leetcode_problems/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3783-mirror-distance-of-an-integer](https://github.com/SAI-2509/leetcode_problems/tree/main/3783-mirror-distance-of-an-integer/) | Easy |
 | [3894-traffic-signal-color](https://github.com/SAI-2509/leetcode_problems/tree/main/3894-traffic-signal-color/) | Easy |
 | [3959-check-good-integer](https://github.com/SAI-2509/leetcode_problems/tree/main/3959-check-good-integer/) | Easy |
@@ -216,6 +217,7 @@ Get a little better every day.
 | [1952-three-divisors](https://github.com/SAI-2509/leetcode_problems/tree/main/1952-three-divisors/) | Easy |
 | [2427-number-of-common-factors](https://github.com/SAI-2509/leetcode_problems/tree/main/2427-number-of-common-factors/) | Easy |
 | [2843-count-symmetric-integers](https://github.com/SAI-2509/leetcode_problems/tree/main/2843-count-symmetric-integers/) | Easy |
+| [3345-smallest-divisible-digit-product-i](https://github.com/SAI-2509/leetcode_problems/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
