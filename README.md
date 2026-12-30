@@ -45,6 +45,7 @@ Get a little better every day.
 | [1572-matrix-diagonal-sum](https://github.com/SAI-2509/leetcode_problems/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/SAI-2509/leetcode_problems/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/SAI-2509/leetcode_problems/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
@@ -59,6 +60,7 @@ Get a little better every day.
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SAI-2509/leetcode_problems/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/SAI-2509/leetcode_problems/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/SAI-2509/leetcode_problems/tree/main/1748-sum-of-unique-elements/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/SAI-2509/leetcode_problems/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -227,6 +229,7 @@ Get a little better every day.
 | [0389-find-the-difference](https://github.com/SAI-2509/leetcode_problems/tree/main/0389-find-the-difference/) | Easy |
 | [0771-jewels-and-stones](https://github.com/SAI-2509/leetcode_problems/tree/main/0771-jewels-and-stones/) | Easy |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/SAI-2509/leetcode_problems/tree/main/1945-sum-of-digits-of-string-after-convert/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3894-traffic-signal-color](https://github.com/SAI-2509/leetcode_problems/tree/main/3894-traffic-signal-color/) | Easy |
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
@@ -268,6 +271,7 @@ Get a little better every day.
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SAI-2509/leetcode_problems/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/SAI-2509/leetcode_problems/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/SAI-2509/leetcode_problems/tree/main/1748-sum-of-unique-elements/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
