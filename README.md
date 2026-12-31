@@ -152,6 +152,7 @@ Get a little better every day.
 | [0672-bulb-switcher-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0728-self-dividing-numbers](https://github.com/SAI-2509/leetcode_problems/tree/main/0728-self-dividing-numbers/) | Easy |
 | [0989-add-to-array-form-of-integer](https://github.com/SAI-2509/leetcode_problems/tree/main/0989-add-to-array-form-of-integer/) | Easy |
+| [1071-greatest-common-divisor-of-strings](https://github.com/SAI-2509/leetcode_problems/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/SAI-2509/leetcode_problems/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/SAI-2509/leetcode_problems/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1323-maximum-69-number](https://github.com/SAI-2509/leetcode_problems/tree/main/1323-maximum-69-number/) | Easy |
@@ -232,16 +233,19 @@ Get a little better every day.
 | ------- | ------- |
 | [0389-find-the-difference](https://github.com/SAI-2509/leetcode_problems/tree/main/0389-find-the-difference/) | Easy |
 | [0771-jewels-and-stones](https://github.com/SAI-2509/leetcode_problems/tree/main/0771-jewels-and-stones/) | Easy |
+| [1071-greatest-common-divisor-of-strings](https://github.com/SAI-2509/leetcode_problems/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/SAI-2509/leetcode_problems/tree/main/1945-sum-of-digits-of-string-after-convert/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3894-traffic-signal-color](https://github.com/SAI-2509/leetcode_problems/tree/main/3894-traffic-signal-color/) | Easy |
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/SAI-2509/leetcode_problems/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [2427-number-of-common-factors](https://github.com/SAI-2509/leetcode_problems/tree/main/2427-number-of-common-factors/) | Easy |
 ## Greatest Common Divisor
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/SAI-2509/leetcode_problems/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [2427-number-of-common-factors](https://github.com/SAI-2509/leetcode_problems/tree/main/2427-number-of-common-factors/) | Easy |
 ## Prime Factorization
 | Problem Name | Difficulty |
