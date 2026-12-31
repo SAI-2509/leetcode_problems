@@ -131,6 +131,7 @@ Get a little better every day.
 | [0283-move-zeroes](https://github.com/SAI-2509/leetcode_problems/tree/main/0283-move-zeroes/) | Easy |
 | [0832-flipping-an-image](https://github.com/SAI-2509/leetcode_problems/tree/main/0832-flipping-an-image/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/SAI-2509/leetcode_problems/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
+| [1768-merge-strings-alternately](https://github.com/SAI-2509/leetcode_problems/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/SAI-2509/leetcode_problems/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -234,6 +235,7 @@ Get a little better every day.
 | [0389-find-the-difference](https://github.com/SAI-2509/leetcode_problems/tree/main/0389-find-the-difference/) | Easy |
 | [0771-jewels-and-stones](https://github.com/SAI-2509/leetcode_problems/tree/main/0771-jewels-and-stones/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/SAI-2509/leetcode_problems/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
+| [1768-merge-strings-alternately](https://github.com/SAI-2509/leetcode_problems/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/SAI-2509/leetcode_problems/tree/main/1945-sum-of-digits-of-string-after-convert/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3894-traffic-signal-color](https://github.com/SAI-2509/leetcode_problems/tree/main/3894-traffic-signal-color/) | Easy |
