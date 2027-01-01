@@ -289,6 +289,7 @@ Get a little better every day.
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/SAI-2509/leetcode_problems/tree/main/0278-first-bad-version/) | Easy |
 | [0367-valid-perfect-square](https://github.com/SAI-2509/leetcode_problems/tree/main/0367-valid-perfect-square/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/SAI-2509/leetcode_problems/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 ## Floyd's Cycle Finding Algorithm
@@ -315,4 +316,8 @@ Get a little better every day.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1051-height-checker](https://github.com/SAI-2509/leetcode_problems/tree/main/1051-height-checker/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/SAI-2509/leetcode_problems/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
