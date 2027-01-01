@@ -43,6 +43,7 @@ Get a little better every day.
 | [1512-number-of-good-pairs](https://github.com/SAI-2509/leetcode_problems/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1534-count-good-triplets](https://github.com/SAI-2509/leetcode_problems/tree/main/1534-count-good-triplets/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/SAI-2509/leetcode_problems/tree/main/1572-matrix-diagonal-sum/) | Easy |
+| [1732-find-the-highest-altitude](https://github.com/SAI-2509/leetcode_problems/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/SAI-2509/leetcode_problems/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -265,6 +266,7 @@ Get a little better every day.
 | ------- | ------- |
 | [0724-find-pivot-index](https://github.com/SAI-2509/leetcode_problems/tree/main/0724-find-pivot-index/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/SAI-2509/leetcode_problems/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1732-find-the-highest-altitude](https://github.com/SAI-2509/leetcode_problems/tree/main/1732-find-the-highest-altitude/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
