@@ -129,6 +129,7 @@ Get a little better every day.
 | [0189-rotate-array](https://github.com/SAI-2509/leetcode_problems/tree/main/0189-rotate-array/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/SAI-2509/leetcode_problems/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/SAI-2509/leetcode_problems/tree/main/0283-move-zeroes/) | Easy |
+| [0345-reverse-vowels-of-a-string](https://github.com/SAI-2509/leetcode_problems/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0832-flipping-an-image](https://github.com/SAI-2509/leetcode_problems/tree/main/0832-flipping-an-image/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/SAI-2509/leetcode_problems/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/SAI-2509/leetcode_problems/tree/main/1768-merge-strings-alternately/) | Easy |
@@ -232,6 +233,7 @@ Get a little better every day.
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0345-reverse-vowels-of-a-string](https://github.com/SAI-2509/leetcode_problems/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0389-find-the-difference](https://github.com/SAI-2509/leetcode_problems/tree/main/0389-find-the-difference/) | Easy |
 | [0771-jewels-and-stones](https://github.com/SAI-2509/leetcode_problems/tree/main/0771-jewels-and-stones/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/SAI-2509/leetcode_problems/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
