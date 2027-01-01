@@ -24,6 +24,7 @@ Get a little better every day.
 | [0059-spiral-matrix-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0066-plus-one](https://github.com/SAI-2509/leetcode_problems/tree/main/0066-plus-one/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/SAI-2509/leetcode_problems/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0189-rotate-array](https://github.com/SAI-2509/leetcode_problems/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/SAI-2509/leetcode_problems/tree/main/0283-move-zeroes/) | Easy |
 | [0414-third-maximum-number](https://github.com/SAI-2509/leetcode_problems/tree/main/0414-third-maximum-number/) | Easy |
@@ -214,6 +215,7 @@ Get a little better every day.
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0605-can-place-flowers](https://github.com/SAI-2509/leetcode_problems/tree/main/0605-can-place-flowers/) | Easy |
 | [1323-maximum-69-number](https://github.com/SAI-2509/leetcode_problems/tree/main/1323-maximum-69-number/) | Easy |
 ## Enumeration
@@ -324,4 +326,8 @@ Get a little better every day.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/SAI-2509/leetcode_problems/tree/main/0278-first-bad-version/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/SAI-2509/leetcode_problems/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 <!---LeetCode Topics End-->
