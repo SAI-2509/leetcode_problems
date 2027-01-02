@@ -63,6 +63,7 @@ Get a little better every day.
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SAI-2509/leetcode_problems/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/SAI-2509/leetcode_problems/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/SAI-2509/leetcode_problems/tree/main/1748-sum-of-unique-elements/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/SAI-2509/leetcode_problems/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/SAI-2509/leetcode_problems/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/SAI-2509/leetcode_problems/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -241,6 +242,7 @@ Get a little better every day.
 | [0771-jewels-and-stones](https://github.com/SAI-2509/leetcode_problems/tree/main/0771-jewels-and-stones/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/SAI-2509/leetcode_problems/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/SAI-2509/leetcode_problems/tree/main/1768-merge-strings-alternately/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/SAI-2509/leetcode_problems/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/SAI-2509/leetcode_problems/tree/main/1945-sum-of-digits-of-string-after-convert/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SAI-2509/leetcode_problems/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3894-traffic-signal-color](https://github.com/SAI-2509/leetcode_problems/tree/main/3894-traffic-signal-color/) | Easy |
